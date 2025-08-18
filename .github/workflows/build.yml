@@ -6,6 +6,7 @@ on:
       - "*"
     branches:
       - "main"
+      - "ryuu-dev"
   pull_request:
   workflow_dispatch:
 
